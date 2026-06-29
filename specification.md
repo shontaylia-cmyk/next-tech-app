@@ -1,21 +1,19 @@
-# Specification: [Your App Idea Name]
+# Specification: Hair Style Studio
 
-App description: [Write a one or two sentences describing what your app does and who it’s for.]
+App description: My app is for people who want to explore and style their hair. The website is here for all hair types, whether short, medium, or long. It shows hairstyle ideas, styling categories, and service inspirations in a simple and friendly way.
 
 ## Style and Theme
 
-[Describe the look and feel of your app.] 
-
 Overall mood:
-Examples: fun and playful, calm and professional, bold and energetic, etc.
+friendly, modern, and uplifting.
 
-Use the *style-guide.html* for details on styling -- fonts, colors, and layout.
+Use the *style-guide.html* for details on styling -- soft colors, clean cards, and easy-to-read headings.
 
 ## User Scenarios
 
 ### Story 1 (most important)
 
-[Write 1-2 sentences. Who is using the app, what do they want to do, and what do they see when it works? Write it like you are describing it to a friend.]
+A person wants a new hair idea. They open the home page, click to browse style ideas, and then open one style detail page to learn more about that look.
 
 ---
 

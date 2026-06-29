@@ -36,7 +36,17 @@ const app = Vue.createApp({
       error: '',
     });
 
-    fetch('items-template.csv')
+    function normalizeImageUrl(rawUrl) {
+      const url = String(rawUrl || '').trim();
+      if (url === '') return '';
+      let normalized = url.replace(/\\/g, '/');
+      if (normalized.startsWith('next-tech-app/')) {
+        normalized = normalized.slice('next-tech-app/'.length);
+      }
+      return normalized;
+    }
+
+    fetch('items.csv')
       .then((response) => {
         if (!response.ok) {
           throw new Error('Could not load CSV data file.');
@@ -57,7 +67,7 @@ const app = Vue.createApp({
                 name: String(row.name || '').trim(),
                 description: String(row.description || '').trim(),
                 category: String(row.category || '').trim(),
-                imageUrl: String(row.image_url || '').trim(),
+                imageUrl: normalizeImageUrl(row['image-url'] || row.image_url || ''),
                 location: String(row.location || '').trim(),
               }));
               itemsStore.error = '';

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Simple Style Guide</title>
+    <title>Hair Style Guide</title>
     <style>
       * {
         box-sizing: border-box;
@@ -14,7 +14,7 @@
         padding: 24px;
         font-family: Arial, sans-serif;
         line-height: 1.5;
-        background-color: #f5f5f5;
+        background-color: #fff0f5;
       }
 
       main {
@@ -24,7 +24,7 @@
 
       section {
         background-color: #ffffff;
-        border: 1px solid #dddddd;
+        border: 1px solid #f2d5e4;
         padding: 16px;
         margin-bottom: 16px;
       }
@@ -32,6 +32,8 @@
       .swatch {
         width: 140px;
         height: 70px;
+        border-radius: 12px;
+        border: 1px solid #e8d5dc;
       }
 
       .bg-primary {
@@ -43,28 +45,32 @@
       }
 
       button {
-        background-color: #667eea;
+        background-color: #d16ba2;
         color: #ffffff;
         border: none;
         padding: 10px 14px;
+        border-radius: 6px;
+        cursor: pointer;
       }
 
       button:hover {
-        background-color: #5568d3;
+        background-color: #b44f8a;
       }
 
       input,
       textarea {
         width: 100%;
         padding: 8px;
-        border: 1px solid #cccccc;
+        border: 1px solid #e4c8d8;
         margin-bottom: 12px;
+        border-radius: 6px;
       }
 
       .card {
-        border: 1px solid #dddddd;
+        border: 1px solid #f2d5e4;
         padding: 12px;
-        background-color: #fafafa;
+        background-color: #fff7fb;
+        border-radius: 10px;
       }
 
       .card h3,
@@ -77,6 +83,7 @@
         display: block;
         width: 100%;
         height: auto;
+        border-radius: 10px;
       }
 
       .card-grid {
@@ -94,13 +101,13 @@
   <body>
     <main>
       <header>
-        <h1>Style Guide</h1>
-        <p>This page shows the basic style for our upcoming web app.</p>
+        <h1>Hair Style Guide</h1>
+        <p>This style guide shows the colors, buttons, and cards for the hair styling app.</p>
       </header>
 
       <section>
         <b>Color Palette</b>
-        <p>Use one main color and one secondary color.</p>
+        <p>Use the palette from the first style guide: a strong blue primary color and a purple secondary color.</p>
         <div class="row">
           <div>
             <div class="swatch bg-primary"></div>
@@ -115,23 +122,22 @@
 
       <section>
         <b>Typography</b>
-        <p>Heading text is larger than body text.</p>
+        <p>Headings should stand out and body text should be easy to read.</p>
         <h1>Example Heading 1</h1>
         <p>
-          This is regular paragraph text. Keep body text simple and easy to
-          read.
+          This is regular paragraph text. Keep the wording simple and clear so users can find hair ideas fast.
         </p>
       </section>
 
       <section>
         <b>Button</b>
-        <p>Use one primary button style for key actions.</p>
-        <button>Primary Button</button>
+        <p>Use a strong button style for the main action, like browsing styles.</p>
+        <button class="btn btn-browse">Browse Styles</button>
       </section>
 
       <section>
         <b>Form Elements</b>
-        <p>Use basic form controls with clear labels.</p>
+        <p>Use soft, clean inputs for any user entry forms.</p>
 
         <label for="name">Name</label>
         <input type="text" id="name" placeholder="Enter your name" />
@@ -142,31 +148,35 @@
 
       <section>
         <b>Card Example</b>
-        <p>Cards group related content together.</p>
+        <p>Cards group hairstyle details into neat, easy-to-scan blocks.</p>
         <div class="card-grid">
           <div class="card">
-            <h3>Card One</h3>
-            <p>This is a basic card with a title and short description.</p>
+            <img
+              src="https://picsum.photos/seed/sleek-bob/600/400"
+              alt="Sleek Bob hairstyle image" />
+            <h3>Sleek Bob</h3>
+            <p>Short and polished haircut for a smooth everyday style.</p>
           </div>
           <div class="card">
-            <h3>Card Two</h3>
-            <p>This is a second card with the same simple structure.</p>
+            <h3>Curly Curls</h3>
+            <p>Natural curl styling with shine and soft hold.</p>
           </div>
           <div class="card">
             <img
-              src="web-app/data/images/coffee-corner.jpg"
-              alt="Example Image" />
-            <h3>Card Three</h3>
-            <p>This is a third card that completes the grid example.</p>
+              src="https://picsum.photos/seed/hair-style/600/400"
+              alt="Example hairstyle" />
+            <h3>Long Waves</h3>
+            <p>Soft beachy waves for medium and long hair.</p>
           </div>
         </div>
       </section>
 
       <footer>
         <p>
-          Tip: Students can edit colors, spacing, and text to define app style.
+          Tip: Use this guide to shape the app colors and make the interface feel like a salon.
         </p>
       </footer>
     </main>
   </body>
 </html>
+

@@ -13,3 +13,76 @@
 .item-detail-image {
   max-height: 320px;
 }
+
+body {
+  background-color: #6f42c1;
+  color: #0d1f3c;
+}
+
+.navbar {
+  background-color: #ffffff;
+}
+
+.btn-primary {
+  background-color: #667eea;
+  border-color: #667eea;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #5466d2;
+  border-color: #5466d2;
+}
+
+/* Home button custom pink styling */
+.home-btn {
+  background-color: #ff69b4;
+  border-color: #ff69b4;
+  color: #ffffff;
+}
+
+.home-btn:hover,
+.home-btn:focus {
+  background-color: #ff4f9a;
+  border-color: #ff4f9a;
+  color: #ffffff;
+}
+
+/* Make all navbar buttons the same pink as Home */
+.navbar .btn {
+  background-color: #ff69b4;
+  border-color: #ff69b4;
+  color: #ffffff;
+}
+
+.navbar .btn:hover,
+.navbar .btn:focus {
+  background-color: #ff4f9a;
+  border-color: #ff4f9a;
+  color: #ffffff;
+}
+
+/* Browse Styles button purple styling */
+.btn-browse {
+  background-color: #ff69b4; /* pink */
+  border-color: #ff69b4;
+  color: #ffffff;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.25rem;
+}
+
+.btn-browse:hover,
+.btn-browse:focus {
+  background-color: #ff4f9a;
+  border-color: #ff4f9a;
+  color: #ffffff;
+}
+
+.badge.text-bg-primary {
+  background-color: #667eea;
+}
+
+.card {
+  border: 1px solid #dfe4ff;
+  background-color: #ffffff;
+}
